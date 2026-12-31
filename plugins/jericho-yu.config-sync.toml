@@ -11,6 +11,6 @@ package = "https://github.com/jericho-yu/openidea-config-sync/releases/download/
 sha256 = "83b48d10743723beab182c1eca36a0239ac43512b289cabc0f988a451e6aa929"
 
 [[versions]]
-version = "0.2.2"
-package = "https://github.com/jericho-yu/openidea-config-sync/releases/download/v0.2.2/jericho-yu.config-sync-0.2.2.oiplugin"
-sha256 = "aa650ebe4725bfacfacce1d0f826a1cc69910aa5085d8d36a27efaf2ec2bca7a"
+version = "0.2.3"
+package = "https://github.com/jericho-yu/openidea-config-sync/releases/download/v0.2.3/jericho-yu.config-sync-0.2.3.oiplugin"
+sha256 = "4abcc9453dcc528ac49f8d3b6e235d9e212ae20f26f45a837c0f271432fc4cf2"
